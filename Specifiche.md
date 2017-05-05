@@ -15,3 +15,5 @@ Le specifiche interne sono:
 -Utilizzo di GIMP per l'interfaccia grafica
 
 -Utilizzo di Audacity per i suoni
+
+## Specifiche Esterne
