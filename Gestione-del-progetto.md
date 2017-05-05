@@ -6,7 +6,7 @@ Per la realizzazione del progetto è stato utilizzato il modello a cascata per l
 
 Nella pianificazione, dopo un brainstorming generale, sono risultati i seguenti punti principali con relative ore (completate/totali).
 
-**-Menù** Ore (18/20)
+**-Menù** Ore (20/20)
 
 **-Opzioni**  Ore (4/5)
 
