@@ -1,7 +1,9 @@
 PROJECT CHARTER
 Progetto: HexagonProject	Codice Progetto: C00
-Data:  15 dicembre 2016	Revisione: 0
-Cliente:	Sponsor
+
+Data:  15 dicembre 2016  	Revisione: 0
+
+
 
 
 1.	Natura e Caratteristiche del progetto
