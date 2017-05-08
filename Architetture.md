@@ -16,5 +16,5 @@ Le macro aree sono le seguenti
 
 **-Reparto audio**  
 
-#Architettura di basso livello
+# Architettura di basso livello
 
