@@ -36,6 +36,8 @@ Project Manager del progetto sarà Simone Brescia
 
 Il Team di Progetto sarà costituito da Enrico Rinaldi e Simone Brescia
 
+(link organigramma)
+
 ## 6.	Tempistica massima
 Il progetto inizia il 26 novembre 2016 e deve essere concluso entro il 30 maggio 2017.
 Timeline:
@@ -43,6 +45,8 @@ Timeline:
 Avvio	Da 26 novembre 2016 a 27 novembre 2016
 Realizzazione	Da 28 novembre 2016 a 15 maggio 2017
 Collaudo e rilascio	Da 16 maggio 2017 a 30 maggio 2017
+
+(link gantt)
 
 ## 7.	Prerequisiti e vincoli
 
