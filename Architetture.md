@@ -1,6 +1,6 @@
 # Architettura di alto livello
 
-Per il progetto è stato utilizzato il motore grafico **Unity 5.5.0f4**.
+Per il progetto è stato utilizzato il motore grafico **Unity 5.5.0f3**.
 
 La divisione principale delle macro aree è avvenuta in 4 cartelle **SplitScreen, Multiplayer, Menu, e Crossover components**. Ogni cartella al suo interno ulteriori divisioni per micro aree o direttamente di tipo di file (scripts, textures, ecc..)
 
