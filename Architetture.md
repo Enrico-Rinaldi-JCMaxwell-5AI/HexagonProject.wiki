@@ -4,7 +4,7 @@ Le macro aree sono le seguenti
 
 **-Menù** 
 
-**-Opzioni**  
+**-Opzioni e gestione comandi**  
 
 **-Modalità di gioco:**
 
