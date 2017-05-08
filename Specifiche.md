@@ -4,7 +4,7 @@
 
 Le specifiche interne sono:
 
--Unity 5.5.0f4
+-Unity 5.5.0f3
 
 -Utilizzo del linguaggio C#
 
