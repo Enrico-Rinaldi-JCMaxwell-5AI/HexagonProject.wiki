@@ -15,3 +15,6 @@ Le macro aree sono le seguenti
 **-Interfaccia grafica**  
 
 **-Reparto audio**  
+
+#Architettura di basso livello
+
