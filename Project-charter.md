@@ -15,19 +15,14 @@ Il progetto di cui si occupa questo elaborato è la progettazione e sviluppo, me
 ## 3.	Principali deriverable
 
 * Pianificazione: PID
-
 * Progettazione: architettura di alto livello 
-
 * Progettazione: architettura di basso livello
-
 * Realizzazione: programma applicativo 
+
 ## 4.	Milestone
 *  Approvazione documento di pianificazione
-
 *  Approvazione documento di progettazione esecutiva
-
 *  Realizzazione prototipo completo
-
 *  Realizzazione del prodotto finito.
 
 ## 5.	Struttura organizzativa
@@ -42,9 +37,9 @@ Il Team di Progetto sarà costituito da Enrico Rinaldi e Simone Brescia
 Il progetto inizia il 26 novembre 2016 e deve essere concluso entro il 30 maggio 2017.
 Timeline:
 
-Avvio	Da 26 novembre 2016 a 27 novembre 2016
-Realizzazione	Da 28 novembre 2016 a 15 maggio 2017
-Collaudo e rilascio	Da 16 maggio 2017 a 30 maggio 2017
+* Avvio	Da 26 novembre 2016 a 27 novembre 2016
+* Realizzazione	Da 28 novembre 2016 a 15 maggio 2017
+* Collaudo e rilascio	Da 16 maggio 2017 a 30 maggio 2017
 
 (link gantt)
 
@@ -52,17 +47,12 @@ Collaudo e rilascio	Da 16 maggio 2017 a 30 maggio 2017
 
 Sono necessarie al progetto le seguenti risorse: 
 
-Ambiente di sviluppo Unity 5.5.0f4
-
-Software  audio Audacity
-
-Software  Google Sketchup
-
-Software  GIMP
-
-Software di Project Management “ProjectLibre”
-
-Training tecnico sui nuovi software
+* Ambiente di sviluppo Unity 5.5.0f4
+* Software  audio Audacity
+* Software  Google Sketchup
+* Software  GIMP
+* Software di Project Management “ProjectLibre”
+* Training tecnico sui nuovi software
 
 ## 8.	Risorse e costi benefici attesi
 
