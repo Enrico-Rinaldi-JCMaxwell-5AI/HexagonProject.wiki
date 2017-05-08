@@ -2,7 +2,7 @@
 
 Per il progetto è stato utilizzato il motore grafico **Unity 5.5.0f4**.
 
-La divisione principale delle macro aree è avenuta in 4 cartelle **SplitScreen, Multiplayer, Menu, e Crossover components**. Ogni cartella al suo interno ulteriori divisioni per micro aree o direttamente di tipo di file (scripts, textures, ecc..)
+La divisione principale delle macro aree è avvenuta in 4 cartelle **SplitScreen, Multiplayer, Menu, e Crossover components**. Ogni cartella al suo interno ulteriori divisioni per micro aree o direttamente di tipo di file (scripts, textures, ecc..)
 
 La realizzazione del gioco richiede la creazione di file script in C# che dovranno essere collegati ai componenti (GameObject) e per essere eseguiti dovranno essere istanziati nella scena in esecuzione. 
 
