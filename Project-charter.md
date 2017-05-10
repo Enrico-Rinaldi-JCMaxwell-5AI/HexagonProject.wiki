@@ -57,7 +57,7 @@ Sono necessarie al progetto le seguenti risorse:
 ## 8.	Risorse e costi benefici attesi
 
 ## 9.	 analisi dei rischi
-(da REDIGER)
+(da redigere)
 ## 10.	Verifica avanzamento lavori e comunicazione
 
 Si produrranno SAL (Stato di Avanzamento Lavori) attraverso report da effettuarsi settimanalmente. Verrà utilizzata la piattaforma online di GITHUB per il versioning. Sarà previsto inoltre come forma di comunicazione all'interno del progetto l'incontro frontale tra i diversi partecipanti.
