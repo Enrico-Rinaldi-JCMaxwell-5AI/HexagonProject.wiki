@@ -54,10 +54,6 @@ Sono necessarie al progetto le seguenti risorse:
 * Software di Project Management “ProjectLibre”
 * Training tecnico sui nuovi software
 
-## 8.	Risorse e costi benefici attesi
-
-## 9.	 analisi dei rischi
-(da redigere)
-## 10.	Verifica avanzamento lavori e comunicazione
+## 8.	Verifica avanzamento lavori e comunicazione
 
 Si produrranno SAL (Stato di Avanzamento Lavori) attraverso report da effettuarsi settimanalmente. Verrà utilizzata la piattaforma online di GITHUB per il versioning. Sarà previsto inoltre come forma di comunicazione all'interno del progetto l'incontro frontale tra i diversi partecipanti.
