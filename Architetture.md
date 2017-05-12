@@ -1,6 +1,6 @@
 # Architettura di alto livello
 
-![]([[https://github.com/username/repository/blob/master/HexagonProject/Hexagon/Immagine.png|alt=Diagramma]])
+![]([[https://github.com/Enrico-Rinaldi-JCMaxwell-5AI/HexagonProject/tree/master/Hexagon/Immagine.png|alt=Diagramma]])
 
 Per il progetto è stato utilizzato il motore grafico **Unity 5.5.0f3**.
 
