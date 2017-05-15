@@ -17,6 +17,3 @@ L'area riguardante i comandi è stata gestita tramite la creazione di uno script
 Tutte le preferenze vengono salvate tramite l'utilizzo dei PlayerPrefs (vedere wiki di unity per maggiori informazioni). Vengono salvate le preferenze riguardanti i tasti per gli input e per la risoluzione preferita dello schermo.
 
 I suoni sono stati creati e importati in Unity. Per la riproduzione di essi vengono utilizzate liberie interne di Unity.
-
-# Architettura di basso livello
-
