@@ -14,4 +14,4 @@ Per i comandi è stato realizzato uno script InputPreferences.cs che si occupa d
 
 ## InputManager.cs 
 
-Quando si clicca sulla modalità splitscreen verrà utilizzato lo script lo script InputManager.cs insieme allo script MenuGUI.cs per la gestione dei joystick che saranno poi disponibili in gioco. Quando almeno due joystick saranno collegati e configurati per le rispettive porte verrà data la possibilità di iniziare la partita
+Quando si clicca sulla modalità splitscreen verrà utilizzato lo script lo script InputManager.cs insieme allo script MenuGUI.cs (il primo per la gestione dei joystick il secondo per l'interfaccia grafica) che saranno poi disponibili in gioco. Quando almeno due joystick saranno collegati e configurati per le rispettive porte verrà data la possibilità di iniziare la partita
