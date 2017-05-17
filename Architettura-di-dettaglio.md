@@ -10,7 +10,7 @@ Il menu ha risoluzione fissa 800x450 , qualsiasi risoluzione in gioco deve avere
 
 ## InputPreferences.cs
 
-Per i comandi è stato realizzato uno script InputPreferences.cs che si occupa di ascoltare gli input e salvarli su disco.
+Per i comandi è stato realizzato uno script InputPreferences.cs che si occupa di ascoltare gli interrupt e di configurare il tasto premuto sull'azione desiderata dall'utente (abilità o altro) e salvarli su disco.
 
 ## InputManager.cs 
 
