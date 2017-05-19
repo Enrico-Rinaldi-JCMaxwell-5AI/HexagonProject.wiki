@@ -14,4 +14,17 @@ Per i comandi è stato realizzato uno script InputPreferences.cs che si occupa d
 
 ## InputManager.cs 
 
-Quando si clicca sulla modalità splitscreen verrà utilizzato lo script lo script InputManager.cs insieme allo script MenuGUI.cs (il primo per la gestione dei joystick il secondo per l'interfaccia grafica) che saranno poi disponibili in gioco. Quando almeno due joystick saranno collegati e configurati per le rispettive porte verrà data la possibilità di iniziare la partita
+Quando si clicca sulla modalità splitscreen verrà utilizzato lo script lo script InputManager.cs insieme allo script MenuGUI.cs (il primo per la gestione dei joystick il secondo per l'interfaccia grafica) che saranno poi disponibili in gioco. Quando almeno due joystick saranno collegati e configurati per le rispettive porte verrà data la possibilità di iniziare la partita instanziando un prefab che contiente il GameController.cs ,SplitScreenView.cs e SplitScreenModel.cs .
+
+
+## GameController.cs
+
+Per gestire tutti gli avvenimenti durante la partita verrà utilizzato lo script GameController.cs che si occupa del numero di palline in campo, dei cannoni laterali, della torretta centrale, dello spawn delle bombe, il reverse e i punteggi dei giocatori. Seguendo il modello MVC si interfaccia con due script pricipali **SplitScreenView.cs** e **SplitScreenModel.cs** e script minori: Abilities.cs, BallScript.cs, Bomb.cs, ExplosionScript.cs, ExplosionSphere.cs, LimitController.cs, NavController.cs, ParticlesScript.cs, RepulsionScript.cs e ShieldScript.cs.
+
+## SplitScreenView.cs
+
+Gestisce gli input delle navette, muovendole, e gestisce l'interfaccia grafica.
+
+## SplitScreenModel.cs
+
+Si occupa di tenere tutte le informazioni della partita, sia costanti che variabili, come il numero di palline in campo, il punteggio di ogni giocatore. Non è un Monobehaviour ma è una classe.
