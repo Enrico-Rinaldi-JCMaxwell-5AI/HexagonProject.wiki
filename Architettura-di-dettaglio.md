@@ -23,7 +23,7 @@ Per gestire tutti gli avvenimenti durante la partita verrà utilizzato lo script
 
 ## SplitScreenView.cs
 
-Gestisce gli input delle navette, muovendole, e gestisce l'interfaccia grafica.
+Gestisce gli input dei controller muovendo le navette e gestisce l'interfaccia grafica.
 
 ## SplitScreenModel.cs
 
