@@ -1,6 +1,6 @@
 ## Game.unity
-
-
+La scena, quindi l'ambiente 3D, viene impostata inserendo tutti gli oggetti statici nella scena di gioco.
+La scena viene salvata con il nome Game e l'estensione .unity.
 
 ## MenuGUI.cs
 
