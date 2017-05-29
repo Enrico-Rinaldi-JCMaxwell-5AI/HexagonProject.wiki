@@ -29,9 +29,9 @@ Il progetto di cui si occupa questo elaborato è la progettazione e sviluppo, me
 
 Project Manager del progetto sarà Simone Brescia
 
-Il Team di Progetto sarà costituito da Enrico Rinaldi e Simone Brescia
+I tecnici sviluppatori software sono Simone Brescia e Enrico Rinaldi
 
-(link organigramma)
+Il Team di Progetto sarà costituito da Enrico Rinaldi e Simone Brescia
 
 ## 6.	Tempistica massima
 Il progetto inizia il 26 novembre 2016 e deve essere concluso entro il 30 maggio 2017.
